@@ -1,0 +1,30 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Custom component styles */
+@layer components {
+  .task-drag-handle {
+    @apply text-gray-400 cursor-grab p-1 rounded transition-all duration-200 select-none text-sm;
+  }
+
+  .task-drag-handle:hover {
+    @apply text-primary-600 bg-primary-50;
+  }
+
+  .task-drag-handle:active {
+    @apply cursor-grabbing;
+  }
+
+  .loading-spinner {
+    @apply w-10 h-10 border-4 border-gray-200 border-t-primary-600 rounded-full animate-spin-slow;
+  }
+
+  .loading-spinner--small {
+    @apply w-5 h-5 border-2;
+  }
+
+  .loading-spinner--large {
+    @apply w-15 h-15 border-6;
+  }
+}
